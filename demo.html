@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Ofertas Verificadas — Demo del mecanismo</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 760px; padding: 0 1rem; color: #1a1a1a; }
+  .aviso { background: #fff3cd; border: 2px solid #e0a800; border-radius: 8px; padding: 1rem; font-weight: 700; text-align: center; }
+  section { border: 1px solid #ddd; border-radius: 8px; padding: 1rem 1.25rem; margin-top: 1.5rem; }
+  h1 { font-size: 1.4rem; } h2 { font-size: 1.1rem; margin-top: 0; }
+  .verdict { display: inline-block; background: #1a7f37; color: #fff; border-radius: 6px; padding: .2rem .6rem; font-weight: 700; }
+  .verdict.bad { background: #b42318; } .verdict.wait { background: #b54708; }
+  .tag { background: #eef2ff; border-radius: 4px; padding: .1rem .45rem; font-size: .85em; font-weight: 600; }
+  .breakdown { columns: 2; }
+  .score { font-size: 1.6rem; font-weight: 800; }
+  code { background: #f3f3f3; padding: .1rem .35rem; border-radius: 4px; }
+</style>
+</head>
+<body>
+<p class="aviso">DATOS DE PRUEBA — mecanismo en demostración, no son ofertas reales</p>
+<h1>Ofertas Verificadas — demo del buscador y el veredicto</h1>
+
+<section>
+  <h2>(a) Búsqueda por texto: «freidora aire 5 litros»</h2>
+  <p>Coincidencias del grupo: 4 tokens · Publicaciones agrupadas: 4 · Certeza del grupo: alta</p>
+  <p>Veredicto: <span class="verdict">COMPRA_AHORA</span></p>
+  <p><strong>La mejor compra:</strong> Freidora de aire Ninja AF101 5L — tienda-prueba-a — total puesto en casa: <strong>$1,250</strong></p>
+  <p>Puntuación: <span class="score">87.67</span> / 100</p>
+  <ul class="breakdown"><li>Precio: <strong>35</strong> / 35</li><li>Descuento real: <strong>16.67</strong> / 25</li><li>Vendedor: <strong>18</strong> / 20</li><li>Entrega: <strong>8</strong> / 10</li><li>Devolución: <strong>10</strong> / 10</li></ul>
+  <p>Mediana de 30 días: <strong>$1,500</strong> · Descuento real: <strong>16.67%</strong></p>
+  <p>Motivo: Buen precio real: su total puesto en casa (1250) está 16.67% por debajo de su mediana de 30 días (1500).</p>
+  <p><strong>Alternativas:</strong></p>
+  <ul><li><span class="tag">La más barata</span> Freidora Ninja modelo AF101 capacidad 5L — tienda-prueba-c — total puesto en casa: <strong>$1,100</strong> — score <strong>73</strong> — veredicto ESPERA</li><li><span class="tag">La que llega antes</span> Ninja AF101 Freidora 5 litros envio rapido — tienda-prueba-b — total puesto en casa: <strong>$1,400</strong> — score <strong>78.67</strong> — veredicto ESPERA</li></ul>
+</section>
+
+<section>
+  <h2>(b) Juicio de un link pegado (caro)</h2>
+  <p>Link juzgado: <code>https://ejemplo.invalid/freidora-d-cara</code></p>
+  <p>Ese link: Freidora de aire Ninja AF101 5L gran oferta — tienda-prueba-d — total puesto en casa: <strong>$1,800</strong> — veredicto <span class="verdict wait">ESPERA</span></p>
+  <p>Motivo: Su total puesto en casa (1800) no está al menos 10% por debajo de su mediana de 30 días (1500); conviene esperar una caída.</p>
+  <p><strong>La mejor compra del mismo producto es otra:</strong> Freidora de aire Ninja AF101 5L — tienda-prueba-a — total puesto en casa: <strong>$1,250</strong> — score <strong>87.67</strong> — veredicto COMPRA_AHORA</p>
+  <p>Ahorro frente al link pegado: <strong>$550</strong></p>
+</section>
+
+<section>
+  <h2>(c) Recomendación por necesidad: «laptop para secundaria máximo $8,000»</h2>
+  <p>Presupuesto interpretado: <strong>$8,000</strong> · Palabras clave: laptop, secundaria</p>
+  <p><strong>Recomendada:</strong> Laptop Lenovo IdeaPad 1 8GB 256GB — tienda-prueba-a — total puesto en casa: <strong>$7,500</strong> — veredicto <span class="verdict">COMPRA_AHORA</span> — score <strong>82.36</strong></p>
+  <p>Motivo: Buen precio real: su total puesto en casa (7500) está 11.76% por debajo de su mediana de 30 días (8500).</p>
+</section>
+
+</body>
+</html>
