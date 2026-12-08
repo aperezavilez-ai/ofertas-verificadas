@@ -126,6 +126,8 @@ const html = `<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <title>Ofertas Verificadas — Demo del mecanismo</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta name="theme-color" content="#1e40af">
 <style>
   body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 760px; padding: 0 1rem; color: #1a1a1a; }
   .aviso { background: #fff3cd; border: 2px solid #e0a800; border-radius: 8px; padding: 1rem; font-weight: 700; text-align: center; }
